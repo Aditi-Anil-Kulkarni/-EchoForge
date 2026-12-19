@@ -1,0 +1,302 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EchoForge | Voice Activation System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- HEADER -->
+        <header>
+
+            <div class="logo">
+
+                <div class="logo-icon">E</div>
+
+                <div>
+                    <h1>EchoForge</h1>
+                    <p>INTELLIGENT VOICE ACTIVATION</p>
+                </div>
+
+            </div>
+
+            <div class="system-status">
+
+                <span class="status-dot"></span>
+
+                <span id="systemStatus">System Ready</span>
+
+            </div>
+
+        </header>
+
+
+        <main>
+
+            <!-- WELCOME SECTION -->
+            <section class="welcome-section">
+
+                <p class="eyebrow">
+                    EDGE DEVICE CONTROL SYSTEM
+                </p>
+
+                <h2>
+                    Voice Activated.<br>
+                    <span>Instantly Responsive.</span>
+                </h2>
+
+                <p class="description">
+                    Experience intelligent wake-word detection
+                    designed for low-latency edge device activation.
+                </p>
+
+            </section>
+
+
+            <!-- ESP32 BLUETOOTH CONNECTION -->
+            <section class="connection-card">
+
+                <div class="connection-info">
+
+                    <div class="bluetooth-icon">
+                        ᛒ
+                    </div>
+
+                    <div>
+
+                        <h3>ESP32 Connection</h3>
+
+                        <p id="bluetoothStatus">
+                            Not connected
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    id="connectButton"
+                    class="connect-button">
+
+                    CONNECT ESP32
+
+                </button>
+
+
+                <div
+                    class="connection-indicator"
+                    id="connectionIndicator">
+
+                    OFFLINE
+
+                </div>
+
+            </section>
+
+
+            <!-- VOICE RECOGNITION -->
+            <section class="voice-card">
+
+                <p class="section-label">
+                    VOICE RECOGNITION
+                </p>
+
+
+                <div class="microphone-area">
+
+                    <div
+                        class="mic-ring"
+                        id="micRing">
+
+                        <button
+                            id="listenButton"
+                            class="mic-button">
+
+                            <span class="mic-symbol">
+                                🎙
+                            </span>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <h3 id="listeningStatus">
+                    Ready to Listen
+                </h3>
+
+
+                <p
+                    class="mic-description"
+                    id="micDescription">
+
+                    Press the microphone to start voice recognition.
+
+                </p>
+
+
+                <!-- RECOGNIZED SPEECH -->
+                <div class="recognized-box">
+
+                    <p>
+                        RECOGNIZED SPEECH
+                    </p>
+
+                    <h3 id="recognizedText">
+
+                        Waiting for voice input...
+
+                    </h3>
+
+                </div>
+
+
+                <!-- DETECTION RESULT -->
+                <div
+                    class="result-box"
+                    id="resultBox">
+
+                    <span id="resultIcon">◉</span>
+
+                    <span id="resultText">
+
+                        Waiting for wake word...
+
+                    </span>
+
+                </div>
+
+            </section>
+
+
+            <!-- WAKE WORD CONFIGURATION -->
+            <section class="wakeword-section">
+
+                <h3>
+                    Wake Word Configuration
+                </h3>
+
+                <p>
+                    Only the configured wake word activates the device.
+                </p>
+
+
+                <div class="command-list">
+
+                    <!-- ACCEPTED COMMAND -->
+                    <div class="command-item accepted">
+
+                        <div>
+
+                            <span class="command-tag">
+                                ACTIVATION WORD
+                            </span>
+
+                            <h4>
+                                Echo Forge
+                            </h4>
+
+                        </div>
+
+                        <span class="command-status">
+                            ACCEPTED
+                        </span>
+
+                    </div>
+
+
+                    <!-- REJECTED COMMAND -->
+                    <div class="command-item rejected">
+
+                        <div>
+
+                            <span class="command-tag">
+                                NON-ACTIVATION WORD
+                            </span>
+
+                            <h4>
+                                Hello Device
+                            </h4>
+
+                        </div>
+
+                        <span class="command-status">
+                            REJECTED
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ACTIVITY LOG -->
+            <section class="activity-section">
+
+                <div class="activity-header">
+
+                    <h3>
+                        Activity Log
+                    </h3>
+
+                    <button id="clearLog">
+                        CLEAR
+                    </button>
+
+                </div>
+
+
+                <div
+                    id="activityLog"
+                    class="activity-log">
+
+                    <p class="empty-log">
+
+                        System initialized. Waiting for activity...
+
+                    </p>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- FOOTER -->
+        <footer>
+
+            <p>
+                EchoForge © 2026 |
+                Low Latency Voice Activation for Edge Devices
+            </p>
+
+            <p>
+                POWERED BY ESP32 TECHNOLOGY
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+```

@@ -1,0 +1,729 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: 'Inter', sans-serif;
+
+    background: #080d19;
+
+    color: #ffffff;
+
+    min-height: 100vh;
+
+}
+
+.app-container {
+
+    width: 100%;
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 30px 25px;
+
+}
+
+
+/* HEADER */
+
+header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding-bottom: 30px;
+
+    border-bottom: 1px solid #202b40;
+
+}
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+.logo-icon {
+
+    width: 48px;
+
+    height: 48px;
+
+    background: linear-gradient(135deg, #4776ff, #8b5cf6);
+
+    border-radius: 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 25px;
+
+    font-weight: 800;
+
+}
+
+.logo h1 {
+
+    font-size: 23px;
+
+    font-weight: 800;
+
+}
+
+.logo p {
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    color: #8b9bb5;
+
+    margin-top: 4px;
+
+}
+
+.system-status {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #9caec7;
+
+    font-size: 12px;
+
+}
+
+.status-dot {
+
+    height: 8px;
+
+    width: 8px;
+
+    background: #24d69b;
+
+    border-radius: 50%;
+
+}
+
+
+/* WELCOME SECTION */
+
+.welcome-section {
+
+    margin-top: 55px;
+
+    margin-bottom: 35px;
+
+}
+
+.eyebrow {
+
+    color: #7598ff;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    font-weight: 700;
+
+    margin-bottom: 18px;
+
+}
+
+.welcome-section h2 {
+
+    font-size: clamp(34px, 5vw, 52px);
+
+    line-height: 1.2;
+
+    font-weight: 800;
+
+}
+
+.welcome-section h2 span {
+
+    color: #7896ff;
+
+}
+
+.description {
+
+    color: #94a3b8;
+
+    margin-top: 15px;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+}
+
+
+/* CONNECTION CARD */
+
+.connection-card {
+
+    background: #111a2b;
+
+    border: 1px solid #26344d;
+
+    border-radius: 14px;
+
+    padding: 22px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 25px;
+
+}
+
+.connection-info {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+.bluetooth-icon {
+
+    width: 45px;
+
+    height: 45px;
+
+    background: #1d3158;
+
+    color: #77a0ff;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 12px;
+
+    font-size: 24px;
+
+}
+
+.connection-info h3 {
+
+    font-size: 15px;
+
+}
+
+.connection-info p {
+
+    color: #8b9bb5;
+
+    font-size: 12px;
+
+    margin-top: 5px;
+
+}
+
+.connection-indicator {
+
+    color: #f3ad56;
+
+    background: #392a1a;
+
+    padding: 8px 13px;
+
+    border-radius: 20px;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+}
+
+
+/* VOICE CARD */
+
+.voice-card {
+
+    background: #111a2b;
+
+    border: 1px solid #26344d;
+
+    border-radius: 18px;
+
+    padding: 35px 25px;
+
+    text-align: center;
+
+}
+
+.section-label {
+
+    color: #8b9bb5;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    font-weight: 700;
+
+}
+
+.microphone-area {
+
+    display: flex;
+
+    justify-content: center;
+
+    margin: 35px 0 25px;
+
+}
+
+.mic-ring {
+
+    width: 130px;
+
+    height: 130px;
+
+    border: 2px solid #405dba;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    transition: 0.3s;
+
+}
+
+.mic-button {
+
+    width: 95px;
+
+    height: 95px;
+
+    border-radius: 50%;
+
+    border: none;
+
+    background: linear-gradient(135deg, #4776ff, #8055ed);
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.mic-button:hover {
+
+    transform: scale(1.07);
+
+}
+
+.mic-symbol {
+
+    font-size: 38px;
+
+}
+
+.mic-ring.listening {
+
+    border-color: #22d3a2;
+
+    animation: pulse 1.5s infinite;
+
+}
+
+.mic-button:disabled {
+
+    cursor: not-allowed;
+
+    opacity: 0.7;
+
+}
+
+@keyframes pulse {
+
+    0% {
+        box-shadow: 0 0 0 0 rgba(34, 211, 162, 0.4);
+    }
+
+    70% {
+        box-shadow: 0 0 0 20px rgba(34, 211, 162, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(34, 211, 162, 0);
+    }
+
+}
+
+.voice-card h3 {
+
+    font-size: 19px;
+
+}
+
+.mic-description {
+
+    color: #8b9bb5;
+
+    font-size: 12px;
+
+    margin-top: 10px;
+
+}
+
+
+/* RECOGNIZED TEXT */
+
+.recognized-box {
+
+    background: #0a1221;
+
+    border: 1px solid #26344d;
+
+    padding: 22px;
+
+    border-radius: 12px;
+
+    margin-top: 30px;
+
+}
+
+.recognized-box p {
+
+    color: #7598ff;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    font-weight: 700;
+
+}
+
+.recognized-box h3 {
+
+    font-size: 15px;
+
+    color: #d5deed;
+
+    margin-top: 12px;
+
+    font-weight: 500;
+
+}
+
+
+/* RESULT */
+
+.result-box {
+
+    background: #172238;
+
+    border-radius: 10px;
+
+    padding: 15px;
+
+    margin-top: 15px;
+
+    color: #9caec7;
+
+    font-size: 13px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+}
+
+.result-box.detected {
+
+    background: #103b32;
+
+    color: #42e6b2;
+
+}
+
+.result-box.rejected {
+
+    background: #3b2229;
+
+    color: #ff8585;
+
+}
+
+
+/* WAKE WORD SECTION */
+
+.wakeword-section {
+
+    margin-top: 30px;
+
+    background: #111a2b;
+
+    border: 1px solid #26344d;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+}
+
+.wakeword-section h3 {
+
+    font-size: 17px;
+
+}
+
+.wakeword-section > p {
+
+    color: #8b9bb5;
+
+    font-size: 12px;
+
+    margin-top: 8px;
+
+}
+
+.command-list {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 15px;
+
+    margin-top: 20px;
+
+}
+
+.command-item {
+
+    padding: 18px;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+.accepted {
+
+    background: #10372f;
+
+    border: 1px solid #20644f;
+
+}
+
+.rejected {
+
+    background: #352329;
+
+    border: 1px solid #70404b;
+
+}
+
+.command-tag {
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+    opacity: 0.8;
+
+}
+
+.command-item h4 {
+
+    font-size: 15px;
+
+    margin-top: 9px;
+
+}
+
+.command-status {
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+}
+
+
+/* ACTIVITY LOG */
+
+.activity-section {
+
+    margin-top: 30px;
+
+    background: #111a2b;
+
+    border: 1px solid #26344d;
+
+    border-radius: 15px;
+
+    padding: 25px;
+
+}
+
+.activity-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+.activity-header h3 {
+
+    font-size: 17px;
+
+}
+
+.activity-header button {
+
+    background: transparent;
+
+    border: none;
+
+    color: #7896ff;
+
+    cursor: pointer;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+}
+
+.activity-log {
+
+    margin-top: 20px;
+
+    font-size: 12px;
+
+    color: #a5b4ca;
+
+}
+
+.activity-log p {
+
+    padding: 10px 0;
+
+    border-bottom: 1px solid #26344d;
+
+}
+
+.empty-log {
+
+    color: #718198;
+
+}
+
+
+/* FOOTER */
+
+footer {
+
+    text-align: center;
+
+    margin-top: 40px;
+
+    padding: 25px 0;
+
+    border-top: 1px solid #202b40;
+
+    color: #687a94;
+
+    font-size: 10px;
+
+    line-height: 2;
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .app-container {
+
+        padding: 20px 15px;
+
+    }
+
+    header {
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+    }
+
+    .system-status {
+
+        font-size: 10px;
+
+    }
+
+    .command-list {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .connection-card {
+
+        padding: 16px;
+
+    }
+
+    .voice-card {
+
+        padding: 28px 15px;
+
+    }
+
+}
